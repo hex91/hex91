@@ -24,7 +24,7 @@
 | [AppInspector](https://github.com/hex91/AppInspector) | Root 应用组件研判：四大组件解析 / 拉起未导出 Activity / 卸载 / APK 提取 |
 | [zygisk-gadget-stealth](https://github.com/hex91/zygisk-gadget-stealth) | 基于 Zygisk 的 frida-gadget 按 App 持久化注入：去特征 / 可配置 / WebUI 状态 |
 | [apk-info-tool](https://github.com/hex91/apk-info-tool) | APK 文件解析工具（Python） |
-| [daily_stock_analysis](https://github.com/hex91/daily_stock_analysis) | LLM 驱动的多市场股票智能分析：多源行情、决策看板、定时推送 |
+| [ecapture](https://github.com/hex91/ecapture) | 基于 eBPF 的 SSL/TLS 明文捕获：无需 MITM 代理或自装 CA，支持 Linux / Android（x86_64 / arm64） |
 
 ---
 
